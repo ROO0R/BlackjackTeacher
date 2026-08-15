@@ -1,4 +1,6 @@
-This was created by an LLM with instruction for me. I do not claim to have 'created' it. Use it if you want, I don't give a shit.
+This was created by an LLM with instruction from me. 
+I do not claim to have 'created' it. 
+Use it if you want, I do not give a shit.
 
 
 
